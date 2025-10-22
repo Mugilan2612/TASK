@@ -1,0 +1,124 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+
+
+}
+body{
+    background-color: aqua;
+}
+
+
+section {
+    display: grid;
+    
+    
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows:18em 18em;
+
+    width: 100vw;
+    height: 100vh;
+    
+
+
+}
+
+article {
+    border-radius: 10px;
+      padding: 20px;
+    margin: 0px;
+    background-color: burlywood;
+    height:100%;
+    margin: 20px;
+
+   
+}
+
+.pro1 {
+    display: flex;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+}
+
+.pro1 img {
+    border-radius: 90%;
+    width: 2em;
+}
+
+
+
+.con1 h3 {
+    padding: 10px;
+
+}
+
+.con1 p {
+    margin: 10px;
+}
+
+.tas1 {
+    background-color: blueviolet;
+    color: aliceblue;
+     grid-column: span 2;
+     background-image: url(./images/bg-pattern-quotation.svg);
+     background-repeat: no-repeat;
+     background-position-x:80%;
+     
+    
+
+
+
+
+
+}
+
+.tas2 {
+    background-color: grey;
+    color: white;
+    
+
+}
+
+.tas3 {
+    background-color: white;
+   
+   
+   grid-row: span 2;
+  
+
+
+}
+
+.tas4 {
+
+    background-color: rgb(103, 90, 90);
+    color: aliceblue;
+    
+    grid-column:span 1;
+    
+}
+
+.tas5 {
+    background-color: white;
+   
+    
+     width: 615px;
+    
+ 
+    color: black;
+    
+    
+
+}
+@media all and (max-width: 375px){
+    section{
+    
+    display: block;
+    width: 640px;
+  
+
+    }
+}
